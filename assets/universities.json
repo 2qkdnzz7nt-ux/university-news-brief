@@ -1,0 +1,148 @@
+{
+  "universities": [
+    {
+      "id": "uiuc",
+      "name": "University of Illinois Urbana-Champaign",
+      "shortName": "UIUC",
+      "rssFeeds": [
+        {
+          "name": "Illinois News",
+          "url": "https://illinois.edu/rss",
+          "category": "general"
+        },
+        {
+          "name": "News Bureau",
+          "url": "https://news.illinois.edu/feed/",
+          "category": "general"
+        },
+        {
+          "name": "Engineering News",
+          "url": "https://news.illinois.edu/category/research-news/science-and-technology/engineering/feed/",
+          "category": "engineering"
+        }
+      ],
+      "website": "https://illinois.edu"
+    },
+    {
+      "id": "mit",
+      "name": "Massachusetts Institute of Technology",
+      "shortName": "MIT",
+      "rssFeeds": [
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/rss",
+          "category": "general"
+        },
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/feed/",
+          "category": "technology"
+        },
+        {
+          "name": "CSAIL News",
+          "url": "https://www.csail.mit.edu/rss.xml",
+          "category": "computer_science"
+        }
+      ],
+      "website": "https://mit.edu"
+    },
+    {
+      "id": "harvard",
+      "name": "Harvard University",
+      "shortName": "Harvard",
+      "rssFeeds": [
+        {
+          "name": "Harvard Gazette",
+          "url": "https://news.harvard.edu/gazette/feed/",
+          "category": "general"
+        },
+        {
+          "name": "Harvard CS News",
+          "url": "https://www.seas.harvard.edu/news-events/rss",
+          "category": "computer_science"
+        }
+      ],
+      "website": "https://harvard.edu"
+    },
+    {
+      "id": "stanford",
+      "name": "Stanford University",
+      "shortName": "Stanford",
+      "rssFeeds": [
+        {
+          "name": "Stanford Daily",
+          "url": "https://www.stanforddaily.com/feed/",
+          "category": "general"
+        },
+        {
+          "name": "Stanford CS",
+          "url": "https://cs.stanford.edu/news/rss.xml",
+          "category": "computer_science"
+        },
+        {
+          "name": "Stanford Engineering",
+          "url": "https://engineering.stanford.edu/news/feed",
+          "category": "engineering"
+        }
+      ],
+      "website": "https://stanford.edu"
+    },
+    {
+      "id": "cornell",
+      "name": "Cornell University",
+      "shortName": "Cornell",
+      "rssFeeds": [
+        {
+          "name": "Cornell Engineering",
+          "url": "https://engineering.cornell.edu/feed/",
+          "category": "engineering"
+        },
+        {
+          "name": "Cornell Tech",
+          "url": "https://tech.cornell.edu/feed/",
+          "category": "technology"
+        },
+        {
+          "name": "Cornell Business",
+          "url": "https://business.cornell.edu/feed/",
+          "category": "business"
+        }
+      ],
+      "website": "https://cornell.edu"
+    },
+    {
+      "id": "berkeley",
+      "name": "University of California, Berkeley",
+      "shortName": "UC Berkeley",
+      "rssFeeds": [
+        {
+          "name": "Berkeley News",
+          "url": "https://news.berkeley.edu/feed/",
+          "category": "general"
+        },
+        {
+          "name": "EECS News",
+          "url": "https://eecs.berkeley.edu/news/feed",
+          "category": "computer_science"
+        }
+      ],
+      "website": "https://berkeley.edu"
+    }
+  ],
+  "settings": {
+    "language": "bilingual",
+    "briefStyle": "detailed",
+    "maxItemsPerUniversity": null,
+    "includeAbstract": true,
+    "includeLinks": true,
+    "schedule": {
+      "frequency": "daily",
+      "time": "20:00",
+      "timezone": "Asia/Shanghai"
+    },
+    "email": {
+      "enabled": true,
+      "recipient": "fionalau1977@outlook.com"
+    }
+  }
+}
